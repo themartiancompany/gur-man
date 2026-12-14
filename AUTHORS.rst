@@ -28,7 +28,7 @@
 
 
 ====================================================================================================================================
-Aspe Ur reference retrieval program documentation authors
+Git\* Universal Recipes mirror management tool (gur) documentation authors
 ====================================================================================================================================
 
 * Pellegrino Prevete
@@ -43,6 +43,6 @@ Aspe Ur reference retrieval program documentation authors
   * e-mail: `truocolo@aol.com <mailto:truocolo@aol.com>`_
 
 
-Aspe Ur retrieval program documentation
+Gur
 is released under the terms of the
 GNU Affero General Public License version 3.
