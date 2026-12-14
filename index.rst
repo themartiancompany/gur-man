@@ -42,7 +42,7 @@ GNU Bash reference client manual
 
 .. [1]  `gur`_
 
-        Performs management operation on Ur universal recipes mirrors,
+        Performs management operation on Ur universal recipes mirrors.
 
 See also
 ============
