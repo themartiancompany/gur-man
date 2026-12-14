@@ -2,7 +2,7 @@
 .. _gur:
      insert.domain-here/gur.html
 .. _aspe:
-     insert.domain-here/aspe.html
+     https://themartiancompany.github.io/aspe-man/aspe.html
 .. _pub:
      https://themartiancompany.github.io/pub-man/pub.html
 .. _ur:
