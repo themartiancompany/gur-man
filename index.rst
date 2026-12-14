@@ -27,11 +27,11 @@
    If not, see <https://www.gnu.org/licenses/>.
 
 
-==============================================================================
-Aspe Ur publisher client reference manual pages
-==============================================================================
+===================================================================================
+Git* Ur (gur) Universal Recipes mirror management tool reference manual pages
+===================================================================================
 
-.. image:: https://raw.githubusercontent.com/themartiancompany/ur-data/6e91ae9528911958fe859c8e99c214ee7fac0d40/ur-overlappin.png
+.. image:: https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png
    :alt: Ur logo
    :width: 500px
    :align: center
