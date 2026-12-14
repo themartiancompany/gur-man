@@ -1,4 +1,6 @@
 .. |version| replace:: insert.version.here
+.. _gur:
+     insert.domain-here/gur.html
 .. _aspe:
      insert.domain-here/aspe.html
 .. _pub:
@@ -15,7 +17,7 @@
      https://themartiancompany.github.io/ur-docs
 .. _LibEVM library:
      https://themartiancompany.github.io/libevm
-.. _Pub Github git source code repository:
-     https://github.com/themartiancompany/pub
+.. _Gur Github git source code repository:
+     https://github.com/themartiancompany/gur
 .. _Documentation authors:
      insert.domain.here/AUTHORS.html

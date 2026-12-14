@@ -40,18 +40,16 @@ Aspe Ur publisher client reference manual pages
 GNU Bash reference client manual
 ==================================
 
-.. [1]  `aspe`_
+.. [1]  `gur`_
 
-        Reference program to retrieve packages sources from the Ur,
-        the decentralized, distributed, uncensorable, undeletable
-        user repository and application store of Life and DogeOS.
+        Performs management operation on Ur universal recipes mirrors,
 
 See also
 ============
 
 .. [2]  `ur`_
 
-        Ur reference client program.
+        Ur application store reference client program.
 
 
 .. [3]  `pub`_
@@ -59,44 +57,50 @@ See also
         Ur reference publishing tool program.
 
 
-.. [4]  `evmfs`_
+.. [4]  `aspe`_
+
+        Reference program to retrieve packages sources from the Ur,
+        the decentralized, distributed, uncensorable, undeletable
+        user repository and application store of Life and DogeOS.
+
+.. [5]  `evmfs`_
 
         Ethereum Virtual Machine File System reference client,
         used by the 'pub' to write recipes undeletably.
 
 
-.. [5]  `evm-gpg`_
+.. [6]  `evm-gpg`_
 
         OpenPGP on Ethereum specification reference client,
         used by the 'pub' to sign the recipes.
 
 
-.. [6]  `evm-contract-call`_
+.. [7]  `evm-contract-call`_
 
         EVM Toolchain contract caller, used to interact
         with the programs
 
 
-.. [7]  `Ur documentation`_
+.. [8]  `Ur documentation`_
 
         Ur uncensorable and undeletable application store
         documentation.
 
 
-.. [8]  `LibEVM library`_
+.. [9]  `LibEVM library`_
 
         The 'pub' program is written using the library's
         functions.
 
 
-.. [9]  `Pub Github git source code repository`_
+.. [10]  `Gur Github git source code repository`_
 
-.. [10]  `Documentation authors`_
+.. [11]  `Documentation authors`_
 
 Bugs
 =======
 
-https://github.com/themartiancompany/pub/-/issues
+https://github.com/themartiancompany/gur/-/issues
 
 
 Copyright

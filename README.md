@@ -24,16 +24,26 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Ur application store `aspe` retrieval program manuals
+# Git\* Ur (`gur`) Ur application store program manuals
 
-The [`pub` Ur application store retrieval program](
-  https://github.com/themartiancompany/aspe)
+<div
+   align="center">
+  <img
+     src="https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png"
+     width="500"
+     align="center"
+  />
+</div>
+
+
+The [`gur`](
+  https://github.com/themartiancompany/gur)
 manuals.
 
 You can browse the manuals in HTML on this
 repository's
 [Github Pages](
-  https://themartiancompany.github.io/aspe-man).
+  https://themartiancompany.github.io/gur-man).
 
 ## Installation
 
@@ -45,42 +55,42 @@ make \
   install
 ```
 
-The `aspe` program is part of the uncensorable
+The `gur` program is part of the uncensorable
 and undeletable
 [Ur](
   https://github.com/themartiancompany/ur)
 user repository and application store as
-`aspe`.
+`gur`.
 The source code is published on the
 [Ethereum Virtual Machine File System](
   https://github.com/themartiancompany/evmfs)
 so it can't possibly be taken down.
 
-To upgrade `aspe` from `ur` just type
+To upgrade `gur` from `ur` just type
 
 ```bash
 ur \
-  aspe
+  gur
 ```
 
 A censorable HTTP Github mirror of the recipe published there,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[aspe-ur](
-  https://github.com/themartiancompany/aspe-ur).
+[gur-ur](
+  https://github.com/themartiancompany/gur-ur).
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
 A package stub has also been released on NPM as `asp-extended` which
 is published on
-[`aspe.js`](
-  https://github.com/themartiancompany/aspe.js)
+[`gur.js`](
+  https://github.com/themartiancompany/gur.js)
 which can be installed with
 
 ```bash
 npm \
   install \
-    asp-extended
+    gur.js
 ```
 
 ## License
