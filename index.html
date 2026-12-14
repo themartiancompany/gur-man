@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.11" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Aspe Ur publisher client reference manual pages</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 80%;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <meta
+    property="og:type"
+    content="article"
+  />
+  <meta
+    name="twitter:card"
+    content="summary_large_image"
+  />
+  <meta
+     property="og:title"
+     content="gur manual"
+  />
+  <meta
+   property="og:description"
+   content="The 'gur' (Git* Ur) program manual."
+  />
+  <meta
+    property="og:url"
+    content="https://themartiancompany/github.io/gur-man"
+  />
+  <meta
+    property="og:image"
+    content="https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png"
+  />
+  <meta
+    property="og:image:width"
+    content="1200"
+  />
+  <meta
+    property="og:image:height"
+    content="630"
+  />
+  <meta
+    property="og:author"
+    content="Pellegrino Prevete"
+  />
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html {
+        background-color: #121212;
+        color: #e0e0e0;
+      }
+      body {
+        background-color: #121212;
+        color: #e0e0e0;
+      }
+      a {
+        color: #8ab4f8;
+      }
+      a:visited {
+        color: #c58af9;
+      }
+      pre, code {
+        background-color: #1e1e1e;
+        color: #f8f8f2;
+      }
+      blockquote {
+        color: #a0a0a0;
+        border-left-color: #444;
+      }
+      hr {
+        border-color: #444;
+      }
+    }
+  </style>
+</head>
+<body>
+<section id="aspe-ur-publisher-client-reference-manual-pages"
+class="title document">
+<h1 class="title">Aspe Ur publisher client reference manual pages</h1>
+<img
+src="https://raw.githubusercontent.com/themartiancompany/ur-data/6e91ae9528911958fe859c8e99c214ee7fac0d40/ur-overlappin.png"
+class="align-center" style="width: 500px;" alt="Ur logo" />
+<h2 id="gnu-bash-reference-client-manual">GNU Bash reference client
+manual</h2>
+<table id="footnote-1" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[1]</td>
+<td><p><a href="https://themartiancompany.github.io/gur-man/gur.html"
+class="reference external">gur</a></p>
+<p>Performs management operation on Ur universal recipes
+mirrors,</p></td>
+</tr>
+</tbody>
+</table>
+<h2 id="see-also">See also</h2>
+<table id="footnote-2" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[2]</td>
+<td><p><a href="https://themartiancompany.github.io/ur-man/ur.html"
+class="reference external">ur</a></p>
+<p>Ur application store reference client program.</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-3" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[3]</td>
+<td><p><a href="https://themartiancompany.github.io/pub-man/pub.html"
+class="reference external">pub</a></p>
+<p>Ur reference publishing tool program.</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-4" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[4]</td>
+<td><p><a href="https://themartiancompany.github.io/gur-man/aspe.html"
+class="reference external">aspe</a></p>
+<p>Reference program to retrieve packages sources from the Ur, the
+decentralized, distributed, uncensorable, undeletable user repository
+and application store of Life and DogeOS.</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-5" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[5]</td>
+<td><p><a
+href="https://themartiancompany.github.io/evmfs-man/evmfs.html"
+class="reference external">evmfs</a></p>
+<p>Ethereum Virtual Machine File System reference client, used by the
+'pub' to write recipes undeletably.</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-6" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[6]</td>
+<td><p><a
+href="https://themartiancompany.github.io/evm-gnupg-man/evm-gpg.html"
+class="reference external">evm-gpg</a></p>
+<p>OpenPGP on Ethereum specification reference client, used by the 'pub'
+to sign the recipes.</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-7" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[7]</td>
+<td><p><a
+href="https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html"
+class="reference external">evm-contract-call</a></p>
+<p>EVM Toolchain contract caller, used to interact with the
+programs</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-8" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[8]</td>
+<td><p><a href="https://themartiancompany.github.io/ur-docs"
+class="reference external">Ur documentation</a></p>
+<p>Ur uncensorable and undeletable application store
+documentation.</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-9" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[9]</td>
+<td><p><a href="https://themartiancompany.github.io/libevm"
+class="reference external">LibEVM library</a></p>
+<p>The 'pub' program is written using the library's functions.</p></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-10" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[10]</td>
+<td><a href="https://github.com/themartiancompany/gur"
+class="reference external">Gur Github git source code
+repository</a></td>
+</tr>
+</tbody>
+</table>
+<table id="footnote-11" class="docutils footnote" data-frame="void"
+data-rules="none">
+<tbody data-valign="top">
+<tr>
+<td class="label">[11]</td>
+<td><a href="https://themartiancompany.github.io/gur-man/AUTHORS.html"
+class="reference external">Documentation authors</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="bugs">Bugs</h2>
+<p><a href="https://github.com/themartiancompany/gur/-/issues"
+class="reference external">https://github.com/themartiancompany/gur/-/issues</a></p>
+<h2 id="copyright">Copyright</h2>
+<p>Copyright Pellegrino Prevete. AGPL-3.0.</p>
+</section>
+</body>
+</html>

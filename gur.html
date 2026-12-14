@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.11" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>gur</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 80%;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <meta
+    property="og:type"
+    content="article"
+  />
+  <meta
+    name="twitter:card"
+    content="summary_large_image"
+  />
+  <meta
+     property="og:title"
+     content="gur manual"
+  />
+  <meta
+   property="og:description"
+   content="The 'gur' command manual."
+  />
+  <meta
+    property="og:url"
+    content="https://themartiancompany/github.io/gur-man/gur.html"
+  />
+  <meta
+    property="og:image"
+    content="https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png"
+  />
+  <meta
+    property="og:image:width"
+    content="1200"
+  />
+  <meta
+    property="og:image:height"
+    content="630"
+  />
+  <meta
+    property="og:author"
+    content="Pellegrino Prevete"
+  />
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html {
+        background-color: #121212;
+        color: #e0e0e0;
+      }
+      body {
+        background-color: #121212;
+        color: #e0e0e0;
+      }
+      a {
+        color: #8ab4f8;
+      }
+      a:visited {
+        color: #c58af9;
+      }
+      pre, code {
+        background-color: #1e1e1e;
+        color: #f8f8f2;
+      }
+      blockquote {
+        color: #a0a0a0;
+        border-left-color: #444;
+      }
+      hr {
+        border-color: #444;
+      }
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">gur</h1>
+</header>
+<h1 data-align="center" id="gur">gur</h1>
+<p><a href="#Name">Name</a><br />
+<a href="#Synopsis">Synopsis</a><br />
+<a href="#Description">Description</a><br />
+<a href="#Commands">Commands</a><br />
+<a href="#Keys">Keys</a><br />
+<a href="#Values">Values</a><br />
+<a href="#Credentials">Credentials</a><br />
+<a href="#Options">Options</a><br />
+<a href="#Copyright">Copyright</a><br />
+<a href="#See%20also">See also</a><br />
+</p>
+<hr />
+<h2 id="name">Name <span id="Name"></span></h2>
+<p>gur - Ur Github HTTP mirrors management tool</p>
+<h2 id="synopsis">Synopsis <span id="Synopsis"></span></h2>
+<p><strong>gur</strong> <em>[options] command key value</em></p>
+<h2 id="description">Description <span id="Description"></span></h2>
+<p>Performs management operation on Ur mirrors.</p>
+<p>For Github, it retrieves information about public or private repos
+and checks whether they are conformant to the format.</p>
+<p>For Gitlab, it retrieve artifacts and reads project IDs.</p>
+<h2 id="commands">Commands <span id="Commands"></span></h2>
+<p><strong>get</strong> <em>key</em> (<em>package</em>)</p>
+<p>Reads the value for the selected key.</p>
+<p><strong>check</strong> <em>key</em> (<em>package</em>)</p>
+<p>Checks whether the selected key (or all if none) has been correctly
+set for the package mirror.</p>
+<h2 id="keys">Keys <span id="Keys"></span></h2>
+<p><strong>ci</strong></p>
+<p>Continuous Integration setup in mirror repository.</p>
+<p><strong>env</strong></p>
+<p>Environment variables in a Gitlab mirror repository.</p>
+<p><strong>secrets</strong></p>
+<p>Secret environment varibales in a Github mirror repository.</p>
+<p><strong>log</strong></p>
+<p>Returns latest CI log for a mirror repository.</p>
+<p><strong>repos</strong></p>
+<p>Returns all Ur repos in the target namespace.</p>
+<p><strong>description</strong></p>
+<p>Description of mirror repository.</p>
+<p><strong>homepage</strong></p>
+<p>Homepage of a mirror repository.</p>
+<p><strong>topics</strong></p>
+<p>Topics of a mirror repository.</p>
+<p><strong>project_id</strong></p>
+<p>Project ID for a gitlab.com repository.</p>
+<p><strong>artifacts</strong></p>
+<p>Latest artifact for an Ur Gitlab mirror.</p>
+<p><strong>releases</strong></p>
+<p>Get releases for an Ur Gitlab mirror.</p>
+<p><strong>release</strong></p>
+<p>Downloads latest release assets for an Ur Gitlab mirror.</p>
+<h2 id="values">Values <span id="Values"></span></h2>
+<p><strong>package-name</strong></p>
+<p>An Ur package name (mirrors have same name with just the extra
+<em>-ur</em> suffix).</p>
+<h2 id="credentials">Credentials <span id="Credentials"></span></h2>
+<p><em>Gitlab.com</em> access tokens must be stored in
+<em>$HOME/.config/gitlab.com/&lt;namespace&gt;.txt</em>.</p>
+<p>If the namespace token is missing, the <em>default</em> one will be
+selected instead.</p>
+<h2 id="options">Options <span id="Options"></span></h2>
+<p><strong>-N </strong><em>namespace</em></p>
+<p>Target namespace for the Ur repositories.</p>
+<p><strong>-W </strong><em>cache-dir</em></p>
+<p>Location where to temporary store resources.</p>
+<table width="100%" data-border="0" data-rules="none" data-frame="void"
+data-cellspacing="0" data-cellpadding="0">
+<tbody>
+<tr data-valign="top" data-align="left">
+<td width="6%"></td>
+<td width="3%"><p><strong>-h</strong></p></td>
+<td width="6%"></td>
+<td width="28%"><p>Displays help.</p></td>
+<td width="57%"></td>
+</tr>
+<tr data-valign="top" data-align="left">
+<td width="6%"></td>
+<td width="3%"><p><strong>-c</strong></p></td>
+<td width="6%"></td>
+<td width="28%"><p>Enable color output.</p></td>
+<td width="57%"></td>
+</tr>
+<tr data-valign="top" data-align="left">
+<td width="6%"></td>
+<td width="3%"><p><strong>-v</strong></p></td>
+<td width="6%"></td>
+<td width="28%"><p>Enable verbose output.</p></td>
+<td width="57%"></td>
+</tr>
+</tbody>
+</table>
+<h2 id="copyright">Copyright <span id="Copyright"></span></h2>
+<p>Copyright Pellegrino Prevete. AGPL-3.0.</p>
+<h2 id="see-also">See also <span id="See also"></span></h2>
+<p><strong>ur</strong></p>
+<p>Reference utility to publish packages on the Ur, the decentralized,
+distributed, uncensorable, undeletable user repository and application
+store of Life and DogeOS.</p>
+<p><strong>gh</strong></p>
+<p>Github official client.</p>
+<p><strong>fur</strong></p>
+<p>Fallback Ur.</p>
+<p><strong>gl-dl</strong></p>
+<p>Program to download resources from Gitlab with or without an API
+key.</p>
+<hr />
+</body>
+</html>
