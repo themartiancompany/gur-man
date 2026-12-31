@@ -31,8 +31,9 @@
 Git* Ur (gur) Universal Recipes mirror management reference program manual pages
 ======================================================================================
 
-.. image:: https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png
-   :alt: Ur logo
+.. image:: insert.data.domain.here/gurbuildscape.png
+   :target: https://gur.humaninstrumentalityproject.org
+   :alt: Gur wide logo
    :width: 500px
    :align: center
 
