@@ -1,22 +1,22 @@
 .. |version| replace:: insert.version.here
 .. _gur:
-     insert.domain-here/gur.html
+     insert.domain.here/gur.html
 .. _aspe:
-     https://themartiancompany.github.io/aspe-man/aspe.html
+     https://aspe.man.humaninstrumentalityproject.org/aspe.html
 .. _pub:
-     https://themartiancompany.github.io/pub-man/pub.html
+     https://pub.man.humaninstrumentalityproject.org/pub.html
 .. _ur:
-     https://themartiancompany.github.io/ur-man/ur.html
+     https://ur.man.humaninstumentalityproject.org/ur.html
 .. _evmfs:
-     https://themartiancompany.github.io/evmfs-man/evmfs.html
+     https://evmfs.man.humaninstrumentalityproject.org/evmfs.html
 .. _evm-gpg:
-     https://themartiancompany.github.io/evm-gnupg-man/evm-gpg.html
+     https://evm-gnupg.man.humaninstrumentalityproject.org/evm-gpg.html
 .. _evm-contract-call:
-     https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
+     https://evm-contracts-tools.man.humaninstrumentalityproject.org/evm-contract-call.html
 .. _Ur documentation:
-     https://themartiancompany.github.io/ur-docs
+     https://ur.docs.humaninstrumentalityproject.org
 .. _LibEVM library:
-     https://themartiancompany.github.io/libevm
+     https://libevm.humaninstrumentalityproject.org
 .. _Gur Github git source code repository:
      https://github.com/themartiancompany/gur
 .. _Documentation authors:
